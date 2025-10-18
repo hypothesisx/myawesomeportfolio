@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+
+
+body{
+    background-color: rgb(232, 215, 180);
+    font-family: "Roboto", sans-serif;   
+}
+
+img{
+    display: block;
+    margin: 20px auto;
+width: 300px;
+height: 300px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+h3{
+    color: #5e5b60;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+
+#iam {
+    color: #A9A9A9;
+}
+
+ul{
+    padding: 0;
+    list-style: none;
+    text-align: center;
+    width: 300px;
+    margin: 20px auto;
+}
+
+table {
+    background-color: #A9A9A9;
+    width: 600px;
+    margin: 20px auto;
+    border: 1px solid;
+
+}
+
+td {
+border: 1px solid;
+text-align: center;
+}
+
+#figma{
+color: blue;
+}
+
+#html{
+color:green
+}
+
+p{
+    text-align: center;
+}
+
+a{
+   text-decoration: none;
+   display: block;
+   width: 200px;
+   margin: 20px auto;
+   text-align: center;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+hr{
+    width: 200px;
+    height: 10px;
+    background-color: black;
+    border-radius: 7px;
+}
+
+#jane{
+    font-size: 32px;
+}
